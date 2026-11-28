@@ -3,5 +3,5 @@
 - BSCS 2026 - FAST NUCES KHI
 - www.paltuu.pk
 - www.trackboxd.com
-- linkedIn: https://linkedin.com/in/aawaiz
-- email: aawaizali8@gmail.com, aawaiz@paltuu.pk
+- https://linkedin.com/in/aawaiz
+- aawaizali8@gmail.com, aawaiz@paltuu.pk
