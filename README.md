@@ -1,7 +1,7 @@
 [![Rankistan rank badge](https://img.shields.io/endpoint?url=https%3A%2F%2Frankistan-summary-api.academics-ali.workers.dev%2Fapi%2Fbadge%2Fawaz444&style=flat)](https://rankistan.dev)
 
 - BSCS 2026 - FAST NUCES KHI
-- co-founder and ceo @ www.paltuu.pk
-- creator/founder @ www.trackboxd.com
+- www.paltuu.pk
+- www.trackboxd.com
 - linkedIn: https://linkedin.com/in/aawaiz
 - email: aawaizali8@gmail.com, aawaiz@paltuu.pk
